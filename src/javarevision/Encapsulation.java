@@ -18,7 +18,7 @@ public class Encapsulation {
 	}
 	public static void main(String args[]) {
 		Encapsulation obj = new Encapsulation();
-		obj.setName("Ganes");
+		obj.setName("Ganehs");
 		obj.setAge(25);
 		System.out.println(obj.getName());
 		System.out.println(obj.getAge());

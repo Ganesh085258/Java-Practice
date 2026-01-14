@@ -5,7 +5,7 @@ abstract class Bank{
 }
 class HDFC extends Bank{
 	public void credit() {
-		System.out.println("The HDDFC credit");
+		System.out.println("The HDFC credit");
 		}
 	public void debit() {
 		System.out.println("HDFFC debit");
